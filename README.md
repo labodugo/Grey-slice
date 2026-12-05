@@ -89,7 +89,7 @@ But if you want any other size, the camera's parts  generated using a parametric
 **Prerequisites:**
 1. Install [Python](https://www.python.org/)
 2. Install [SolidPython](https://github.com/SolidCode/SolidPython)
-3. Install [OpenSCAD](https://openscad.org/)
+3. Install [OpenSCAD](https://openscad.org/)  (2025.08.17 or later for pdf export, last stable vertion is from 2021)
 4. Install [VScode](https://code.visualstudio.com/)
 5. Install python and openscad addon on vscode
 
@@ -204,6 +204,9 @@ To Do
     
 -juste rename the "export" folder to be like 
 "export_svg_60_170"
+
+-rassemble part from the same layer when pdf export
+
 
 
 ---

@@ -6,13 +6,13 @@ from solid2 import *
 #if you want to cut by hands, you can use https://materlogic.com/en/dxf-viewer to mesure each segment of the dxf file (only work with dxf export) or chose .pdf to print template at scale.
 
 
-file_format = ".dxf"
+file_format = ".pdf"
 previs = False
-openscad_path = "C:\Program Files\OpenSCAD\openscad.exe"
+openscad_path = "C:\Program Files\OpenSCAD_2026\openscad.exe"
 
 # All measurements are in mm
-film_height = 51
-film_length = 169
+film_height = 60
+film_length = 178
 wall_thickness = 10
 sheet_thickness = 3
 lens_plate_hole_diameter = 40
@@ -31,12 +31,22 @@ tolerance_between_parts += tolerance_between_parts
 tolerance_fine += tolerance_fine
 lens_plate_hole_diameter = lens_plate_hole_diameter/2
 
+#lens plate diamiter calcule
+
 if lens_plate_hole_diameter*2 > film_height + margin_film + wall_thickness and bypass_hole_too_big == False:
     print("hole too big")
     hole_too_big = True
 else:
    hole_too_big = False
 
+
+# pdf additional arguments 
+
+if file_format == ".pdf":
+   pdf_additional_arguments = ["-O", "export-pdf/orientation=auto", "-O", "export-pdf/paper-size=a4"]
+
+else:
+   pdf_additional_arguments = []
 
 
 
@@ -114,7 +124,7 @@ FH_7 = (
  .left((film_length + margin_film + wall_thickness + (wall_thickness/2) - tolerance_between_parts)/2)
 - square(film_length + margin_film + (wall_thickness/2) , (sheet_thickness*5))
  .left((film_length + margin_film + (wall_thickness/2))/2).back(sheet_thickness)
-).up(3).forward(film_height*1.5)
+).up(3)
 
 #FH8 slide lock handle
 FH_8_path = "./export/Film_Holder"
@@ -122,8 +132,22 @@ FH_8_file = "/Slide_lock_2"
 FH_8 = (
   square(film_length + margin_film + wall_thickness + (wall_thickness/2) - tolerance_between_parts, (sheet_thickness*2))
  .left((film_length + margin_film + wall_thickness + (wall_thickness/2) - tolerance_between_parts)/2).forward(sheet_thickness*4)
-).up(4).forward(film_height*1.5)
+).up(4)
 
+
+#FH7P slide lock PREVIS (pour le decalage)
+FH_7_P = (
+  square(film_length + margin_film + wall_thickness + (wall_thickness/2) - tolerance_between_parts, (sheet_thickness*6))
+ .left((film_length + margin_film + wall_thickness + (wall_thickness/2) - tolerance_between_parts)/2)
+- square(film_length + margin_film + (wall_thickness/2) , (sheet_thickness*5))
+ .left((film_length + margin_film + (wall_thickness/2))/2).back(sheet_thickness)
+).up(3).forward(film_height*1.5)
+
+#FH8P slide lock handle PREVIS (pour le decalage)
+FH_8_P = (
+  square(film_length + margin_film + wall_thickness + (wall_thickness/2) - tolerance_between_parts, (sheet_thickness*2))
+ .left((film_length + margin_film + wall_thickness + (wall_thickness/2) - tolerance_between_parts)/2).forward(sheet_thickness*4)
+).up(4).forward(film_height*1.5)
 
 
         #REAR STANDARD
@@ -460,6 +484,15 @@ liste_des_formes = [
                     {"path": FS_8_b_path, "nom": FS_8_b_file, "geometrie": FS_8_b},
                     {"path": FS_9_path, "nom": FS_9_file, "geometrie": FS_9},
 
+                    #ground glass
+                    {"path": GG_1_path, "nom": GG_1_file, "geometrie": GG_1},
+                    {"path": GG_2_path, "nom": GG_2_file, "geometrie": GG_2},
+                    {"path": GG_3_a_path, "nom": GG_3_a_file, "geometrie": GG_3_a},
+                    {"path": GG_3_b_path, "nom": GG_3_b_file, "geometrie": GG_3_b},
+                    {"path": GG_4_a_path, "nom": GG_4_a_file, "geometrie": GG_4_a},
+                    {"path": GG_4_b_path, "nom": GG_4_b_file, "geometrie": GG_4_b},
+                    {"path": GG_5_path, "nom": GG_5_file, "geometrie": GG_5},
+
 
 
                     ]
@@ -479,7 +512,7 @@ if previs == False:
         print("dossier cree")
        
         #exectuction de l'export de la pièce depuis le fichier temporaire 
-        subprocess.run([openscad_path, "-o", i["path"] + i["nom"]+ file_format, "tempo.scad"])
+        subprocess.run([openscad_path, "-o", i["path"] + i["nom"]+ file_format, *pdf_additional_arguments , "tempo.scad"])
         print("exporter bien")
 
         #supression du fichier temporaire 
@@ -499,8 +532,8 @@ else:
     +FH_4.color("#da74f3ff")  #top
     +FH_5.color("#b734d8ff")  #joint 
     +FH_6.color("#3234ccff")  #dark slide
-    +FH_7.color("#b734d8ff")  #slide lock
-    +FH_8.color("#da74f3ff")  #slide lock handle  
+    +FH_7_P.color("#b734d8ff")  #slide lock (previs)
+    +FH_8_P.color("#da74f3ff")  #slide lock handle  (previs)
 
     #rear stadandard 
     #+RS_1.color("#c3e93aff")  #bas
