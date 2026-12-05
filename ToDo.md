@@ -17,17 +17,17 @@ using standard achromatic lenses (in a general section about lenses) and make a 
 - Add variable for laser width compensation?
 
 - Make large variables to make creating new parts faster and easier? (like `"fW_m_2w_T"` for `film_width + margin + 2*wall - tolerances`) or better nomenclature:
-`X_film`       
-`{film length}`
+ `X_film`       
+ `{film length}`
 
-`X_first_wall`       
-`{film length + margin}`
+ `X_first_wall`       
+ `{film length + margin}`
 
-`X_second_wall-tolerance`
-`{film length + margin + wall_thickness - tolerance}`
+ `X_second_wall-tolerance`
+ `{film length + margin + wall_thickness - tolerance}`
 
-`X_third_wall`
-`{film length + margin + wall_thickness + wall_thickness}`
+ `X_third_wall`
+ `{film length + margin + wall_thickness + wall_thickness}`
  
 (first, second, third wall from the inside)
 
