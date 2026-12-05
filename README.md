@@ -7,8 +7,9 @@ And can easily be modified/adapted and built with different material (like laser
 ---
 
 
-joli photo du truc 
-
+<img width="250" src="images\1796484515625.jpg" />
+<img width="250" src="images\1796484515602.jpg" />
+<img width="260" src="images\Capture d'écran 2026-12-05 203331.jpg" />
 
 ##  Features & Design
 
@@ -23,12 +24,15 @@ In this repo, you will find already exported file, I chose the size 6/17.8cm bec
 ### Paper Bellows
 Using a DIY bellows provides full lens movements and the ability to change focal lengths. While made of paper, it is inexpensive, easy to fold, and simple to patch/reinforce with black tape.
 
-bellow photo
 
 ### Modular Focusing System
 The front and rear standards are independent and modular. They rely on simple tripode hole to attache on existing gear you might already have:
 *   Basic setup: Two tripods (or one tripod and a flash plate) holding the front and rear standards separately.
 *   My setup : One tripod holding the rear standard with macro focusing rail bewin, with a magic arm attached to the front standard. This allows for precise focusing and movement.
+
+<img width="220" src="images\1796459295978.jpg" />
+<img width="250" src="images\1796484515426.jpg" />
+<img width="300" src="images\IMG_20260724_172522coi.jpg" />
 
 ### Film Back
 The film back features a simple dark slide locking mechanism consisting of two bars loxking on the side of the dark slide, to improve light tightnesse, the dark-slide is never fully remove from the back, it is lock on the top edge edge. By default the slit is on top (to avoid putting mass on the side) but you can invert x and y mesurment to put it on the side.
@@ -36,8 +40,8 @@ As for the film monting, it is ment to be held by weak double sided tape (who is
 
 And modding the back is verry easy, like doing an deep back to use objects coated in photo emulsion as film, 
 
-- photo du dos demis ouvert avec papier dedans 
-- et photo du dos à objects 
+<img width="300" src="images\1796484515503.jpg" />
+<img width="300" src="images\1796484515478.jpg" />
 
 ### Interchangeable Lens Boards
 The lens board is extremely simple: a square of grey cardboard with a hole cut in the center. 
@@ -71,7 +75,7 @@ but other material could be used if you have the tools or will order cutter part
 - paintbrush for glue
 
 
-photos de tt les outils nécessaires 
+<img width="500" src="images\1796484515529.jpg" />
 
 
 ---
@@ -115,8 +119,7 @@ when in presvis= true, pour choisir quelle pièce afficher ou cacher, il faut me
 
 
 
-photo des variables 
-screen de la pres visu openscad 
+<img width="400" src="images\Capture d'écran 2026-12-05 204823.jpg" />
 
 
 3. Run the script.
@@ -147,7 +150,7 @@ you can also print all pieces .pdf on paper and glue (with a light glue spray) t
 
 you can also , if you have one, laser cut everyching, or inse an online laser cutting services.
 
-photo de découpe 
+<img width="250" src="images\1796500801334.jpg" />
 
 
 ### 3. Gluing the Assembly
@@ -157,7 +160,7 @@ Wood glue (PVA) is cheap and works perfectly for grey cardboard.
 3. Place a heavy book on top or use clamps to hold it flat. **Do not apply too much pressure**, as this can warp the cardboard and make harder the fit of the parts. 
 *(Optional: You can dye the wood glue black before applying to ensure perfect light-tightness, though this is is overkill).*
 
-<img width="320" alt="Gluing the panels" src="https://github.com/user-attachments/assets/be3dbe97-3e83-4071-aa85-ba86a561b4f0" />
+<img width="350" src="images\1796500801231.jpg" />
 
 ### 4. Making the Bellows
 The bellows are made from thick black Canson paper.(160-200g)
@@ -168,13 +171,13 @@ The bellows are made from thick black Canson paper.(160-200g)
 4. Cut out the exterior shape. 
 5. Glue the ends of the sheet to form a tube, and begin carefully folding the ridges along your scored lines.
 
-<img width="320" alt="Bellows Fold 1" src="https://github.com/user-attachments/assets/d04dfdb4-7f54-479c-83d7-7134e84f29da" />
-<img width="320" alt="Bellows Fold 2" src="https://github.com/user-attachments/assets/81d1dc75-0875-4903-abc1-2bacbd592b56" />
-<img width="320" alt="Bellows Fold 3" src="https://github.com/user-attachments/assets/1f74921d-ef1e-4af6-b975-9e20e117f207" />
-<img width="320" alt="Bellows Fold 4" src="https://github.com/user-attachments/assets/f5979992-e605-4bed-87a2-29f09e293fdb" />
-<img width="240" alt="Bellows Fold 5" src="https://github.com/user-attachments/assets/fdc94b3f-2c9c-4fbc-a48e-b73334c7fc3e" />
+<img width="250" src="images\IMG_20260626_151021.jpg" />
+<img width="320" src="images\IMG_20260626_154653.jpg" />
+<img width="320" src="images\IMG_20260626_161644.jpg" />
+<img width="320" src="images\1796500801432.jpg" />
+<img width="320" src="images\IMG_20260626_173047.jpg" />
 
----
+
 
 ## Using Grey-slice
 
@@ -185,8 +188,13 @@ Because the camera is made of paper and cardboard, it is not weather-sealed and 
 The bellow make the camera relatively compact when folded and with mini tripod, the 6/18cm version can fit in a small camera bag,
 even the ULF vertion, like 20/50cm,can fit in a big bag, with the tripod on the side, and other accessories in a small bag.
 
-photo de l'appareil dans le petit sac, a l'intérieur et extérieur 
-ulf + 6/18
+<img width="320" src="images\1796484515455.jpg" />
+<img width="320" src="images\1796484515402.jpg" />
+
+<img width="320" src="first prototype (20-50cm)\1796484515356.jpg" />
+<img width="300" src="first prototype (20-50cm)\1796484515378.jpg" />
+ 
+
 
 ### Film Recommendations
 Because the camera currently relies on a lens cap instead of a mechanical shutter (for now), exposure times need to be long. So a verry low iso is helpful.

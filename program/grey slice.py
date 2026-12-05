@@ -7,7 +7,7 @@ from solid2 import *
 
 
 file_format = ".pdf"
-previs = False
+previs = True
 openscad_path = "C:\Program Files\OpenSCAD_2026\openscad.exe"
 
 # All measurements are in mm
@@ -525,17 +525,17 @@ else:
  
     cube(0)
 
-    #film holder
-    +FH_1.color("#b734d8ff")  #bas (film plane)
-    +FH_2.color("#da74f3ff")  #spacer 
-    +FH_3.color("#b734d8ff")  #enclosure dark slide
-    +FH_4.color("#da74f3ff")  #top
-    +FH_5.color("#b734d8ff")  #joint 
-    +FH_6.color("#3234ccff")  #dark slide
-    +FH_7_P.color("#b734d8ff")  #slide lock (previs)
-    +FH_8_P.color("#da74f3ff")  #slide lock handle  (previs)
+          #film holder
+    #+FH_1.color("#b734d8ff")  #bas (film plane)
+    #+FH_2.color("#da74f3ff")  #spacer 
+    #+FH_3.color("#b734d8ff")  #enclosure dark slide
+    #+FH_4.color("#da74f3ff")  #top
+    #+FH_5.color("#b734d8ff")  #joint 
+    #+FH_6.color("#3234ccff")  #dark slide
+    #+FH_7_P.color("#b734d8ff")  #slide lock (previs)
+    #+FH_8_P.color("#da74f3ff")  #slide lock handle  (previs)
 
-    #rear stadandard 
+         #rear stadandard 
     #+RS_1.color("#c3e93aff")  #bas
     #+RS_2_a.color("#90a546ff")  #slot tige
     #+RS_2_b.color("#90a546ff")
@@ -546,40 +546,39 @@ else:
     #+RS_4.color("#90a546ff")
     #+RS_5.color("#c3e93aff")
     #+RS_6.color("#90a546ff")
-    #+RS_7.color("#c3e93aff")
-    #+RS_8.color("#90a546ff")  #interface bellow
+  #  +RS_7.color("#c3e93aff")
+   # +RS_8.color("#90a546ff")  #interface bellow
     #+RS_9_a.color("#657235ff") #tige
     #+RS_9_b.color("#657235ff")
     #+RS_10_a.color("#7f8b50ff")
     #+RS_10_b.color("#7f8b50ff")
 
-    #front standard 
+            #front standard 
+    #+FS_1.color("#be5f3aff")    #back
+    #+FS_2.color("#db8360ff")
+    #+FS_3_a.color("#be5f3aff")  #slot tige
+    #+FS_3_b.color("#be5f3aff")
+    #+FS_3_c.color("#be5f3aff")
+    #+FS_3_d.color("#be5f3aff")
+    #+FS_4.color("#db8360ff")     #top
+    #+FS_5.color("#be5f3aff")     #thikkener
+    #+FS_6.color("#db8360ff")     #thikkener 
+    #+FS_7_a.color("#657235ff")   #tiges
+    #+FS_7_b.color("#657235ff")
+    #+FS_8_a.color("#7f8b50ff")
+    #+FS_8_b.color("#7f8b50ff")
+    #+FS_9.color("#2a37adff")     # lens plate
 
-    +FS_1.color("#be5f3aff")    #back
-    +FS_2.color("#db8360ff")
-    +FS_3_a.color("#be5f3aff")  #slot tige
-    +FS_3_b.color("#be5f3aff")
-    +FS_3_c.color("#be5f3aff")
-    +FS_3_d.color("#be5f3aff")
-    +FS_4.color("#db8360ff")     #top
-    +FS_5.color("#be5f3aff")     #thikkener
-    +FS_6.color("#db8360ff")     #thikkener 
-    +FS_7_a.color("#657235ff")   #tiges
-    +FS_7_b.color("#657235ff")
-    +FS_8_a.color("#7f8b50ff")
-    +FS_8_b.color("#7f8b50ff")
-    +FS_9.color("#2a37adff")     # lens plate
 
+         #Ground Glass   
 
-    #Ground Glass   
-
-    #+GG_1.color("#2aad33ff") #ground glass side
-    #+GG_2.color("#1f5a23ff") 
-    #+GG_3_a.color("#2aad33ff")
-    #+GG_3_b.color("#2aad33ff")
-    #+GG_4_a.color("#1f5a23ff") #top
-    #+GG_4_b.color("#1f5a23ff") #top
-    #+GG_5.color("#2a37adff") #glass size
+    +GG_1.color("#2aad33ff") #ground glass side
+    +GG_2.color("#1f5a23ff") 
+    +GG_3_a.color("#2aad33ff")
+    +GG_3_b.color("#2aad33ff")
+    +GG_4_a.color("#1f5a23ff") #top
+    +GG_4_b.color("#1f5a23ff") #top
+    +GG_5.color("#2a37adff") #glass size
     
 
                         )
