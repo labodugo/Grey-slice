@@ -3,7 +3,7 @@ import subprocess
 from solid2 import *
 
 
-#if you want to cut by hands, you can use https://materlogic.com/en/dxf-viewer to mesure each segment of the dxf file (only work with dxf export)
+#if you want to cut by hands, you can use https://materlogic.com/en/dxf-viewer to mesure each segment of the dxf file (only work with dxf export) or chose .pdf to print template at scale.
 
 
 file_format = ".dxf"
@@ -17,7 +17,7 @@ wall_thickness = 10
 sheet_thickness = 3
 lens_plate_hole_diameter = 40
 bypass_hole_too_big = False
-# Margins are on each side
+# Margins and tolerances are on each side
 margin_film = 5
 tolerance_between_parts = 1
 tolerance_fine = 0.25
@@ -412,6 +412,9 @@ GG_5 = (
    square(film_length + margin_film + wall_thickness - tolerance_between_parts, film_height + margin_film + wall_thickness - tolerance_between_parts, center=True ) 
 )
 
+
+
+
 liste_des_formes = [
                     #film holder
                     {"path": FH_1_path, "nom": FH_1_file, "geometrie": FH_1},
@@ -467,21 +470,25 @@ if previs == False:
     for i in liste_des_formes:
 
 
+        #creation du .scad pourvla piece 
         scad_render_to_file(i["geometrie"], 'tempo.scad')
         print("fichier tempo cree")
-
+        
+        #creation du dosser de destination de l'export
         os.makedirs(i["path"], exist_ok = True)
         print("dossier cree")
-
+       
+        #exectuction de l'export de la pièce depuis le fichier temporaire 
         subprocess.run([openscad_path, "-o", i["path"] + i["nom"]+ file_format, "tempo.scad"])
         print("exporter bien")
 
+        #supression du fichier temporaire 
         os.remove("tempo.scad")
         print("fichier tempo retirer")
 
 else:
    geometrie_previs = (
-   #le cube vide c est pour pouvoir metre les # et cacher des trucs 
+   #le "cube(0)" c est pour pouvoir metre les # devant les lignes qu'on veut cacher à la presvise 
  
     cube(0)
 
