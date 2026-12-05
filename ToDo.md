@@ -29,7 +29,7 @@ using standard achromatic lenses (in a general section about lenses) and make a 
    `X_third_wall`
    `{film length + margin + wall_thickness + wall_thickness}`
  
-(first, second, third wall from the inside)
+  (first, second, third wall from the inside)
 
 
 - Make a film back that uses 120 film (only using 2 parts, sandwiched using back locking bars?) and advance the film by pushing directly on the backing paper?
