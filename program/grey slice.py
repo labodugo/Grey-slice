@@ -8,9 +8,9 @@ from solid2 import *
 
 
 # File format can be ".svg", ".dxf", or ".pdf"
-file_format = ".svg"
+file_format = ".pdf"
 # previs = True to generate a .scad file to view the model in OpenSCAD; previs = False to export as the selected file type
-previs = True
+previs = False
 # Location of openscad.exe
 openscad_path = "C:\Program Files\OpenSCAD_2026\openscad.exe"
 
@@ -28,15 +28,23 @@ tolerance_fine = 0.25
 
 # Custom front standard size
 
+
+# bellow_margin is the distance between the bellows and the outer/inner edge of the piece
+# 0 means the bellows sit flush with the edge when glued; if too large, it becomes impractical or impossible (negative pleats with) 
+# wall_thickness/4 is a good base that scale with any size 
+bellows_margin = wall_thickness/4
+
+
+
 # Pre-calculation
 wall_thickness += wall_thickness
 margin_film += margin_film
 tolerance_between_parts += tolerance_between_parts
 tolerance_fine += tolerance_fine
 lens_plate_hole_diameter = lens_plate_hole_diameter/2
+bellows_margin += bellows_margin
 
 # Lens plate diameter calculation
-
 if lens_plate_hole_diameter*2 > film_height + margin_film + wall_thickness and bypass_hole_too_big == False:
     print("Hole too big")
     hole_too_big = True
@@ -522,6 +530,23 @@ if previs == False:
         # Delete the temporary file
         os.remove("tempo.scad")
         print("Temporary file removed")
+
+
+      # create bellow quotation .txt
+    with open( './export' + file_format.replace(".", "_") + "_" + str(film_height) + "_" + str(film_length) + "/bellow_quotation.txt", "w") as file:
+          file.write(f"""https://apenasimagens.com/en/bellows-project-tailor-made-for-you/
+
+Fh = {film_height + margin_film + wall_thickness + bellows_margin}
+Fw = {film_length + margin_film + wall_thickness + bellows_margin}
+
+Lh = {film_height + margin_film + wall_thickness + bellows_margin}
+Lw = {film_height + margin_film + wall_thickness + bellows_margin}
+
+Ft = {((film_length + margin_film + (wall_thickness*3) - bellows_margin) - (film_length + margin_film + bellows_margin))/2}
+Lt = {((film_height + margin_film + (wall_thickness*3) - bellows_margin) - (film_height + margin_film + wall_thickness + bellows_margin))/2}
+Bt = {((((film_length + margin_film + (wall_thickness*3) - bellows_margin) - (film_length + margin_film + bellows_margin))/2)
+       +(((film_height + margin_film + (wall_thickness*3) - bellows_margin) - (film_height + margin_film + wall_thickness + bellows_margin))/2))/2}
+                """)        
 
 else:
    geometrie_previs = (

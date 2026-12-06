@@ -1,0 +1,12 @@
+https://apenasimagens.com/en/bellows-project-tailor-made-for-you/
+
+Fh = 95.0
+Fw = 213.0
+
+Lh = 95.0
+Lw = 95.0
+
+Ft = 25.0
+Lt = 15.0
+Bt = 20.0
+                
