@@ -159,7 +159,7 @@ You can also print all `.pdf` pieces on paper and glue (with a light spray adhes
 *   You can use a utility knife for straight lines (don't forget to snap off or replace blades frequently to get cleaner results).
 *   And an X-Acto knife for detailed edges and precise corners.
 
-You can also, if you have one, laser cut everything, or use an online laser cutting service.
+If you have access to a laser cutter, you can also cut all the parts—or use an online laser-cutting service. (In the next image, I split the larger parts in half to fit more pieces onto each panel.)
 
 <img width="250" src="images/1796500801334.jpg" />
 
