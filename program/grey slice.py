@@ -22,7 +22,7 @@ sheet_thickness = 3
 lens_plate_hole_diameter = 40
 bypass_hole_too_big = False
 # Margins and tolerances are on each side
-margin_film = 5
+margin_film = 10
 tolerance_between_parts = 1
 tolerance_fine = 0.25
 
@@ -533,7 +533,7 @@ if previs == False:
 
 
       # create bellow quotation .txt
-    with open( './export' + file_format.replace(".", "_") + "_" + str(film_height) + "_" + str(film_length) + "/bellow_quotation.txt", "w") as file:
+    with open( './export' + file_format.replace(".", "_") + "_" + str(film_height) + "_" + str(film_length) + "/bellow_quotation_and_camera_parameters.txt", "w") as file:
           file.write(f"""https://apenasimagens.com/en/bellows-project-tailor-made-for-you/
 
 Fh = {film_height + margin_film + wall_thickness + bellows_margin}
@@ -546,6 +546,18 @@ Ft = {((film_length + margin_film + (wall_thickness*3) - bellows_margin) - (film
 Lt = {((film_height + margin_film + (wall_thickness*3) - bellows_margin) - (film_height + margin_film + wall_thickness + bellows_margin))/2}
 Bt = {((((film_length + margin_film + (wall_thickness*3) - bellows_margin) - (film_length + margin_film + bellows_margin))/2)
        +(((film_height + margin_film + (wall_thickness*3) - bellows_margin) - (film_height + margin_film + wall_thickness + bellows_margin))/2))/2}
+
+film_height = {film_height}
+film_length = {film_length}
+wall_thickness = {wall_thickness/2}
+sheet_thickness = {sheet_thickness}
+lens_plate_hole_diameter = {lens_plate_hole_diameter/2}
+bypass_hole_too_big = {bypass_hole_too_big}
+margin_film = {margin_film/2}
+tolerance_between_parts = {tolerance_between_parts/2}
+tolerance_fine = {tolerance_fine/2}
+bellows_margin = {bellows_margin/2}
+
                 """)        
 
 else:

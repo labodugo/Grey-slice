@@ -240,3 +240,14 @@ Because the camera currently relies on a lens cap instead of a mechanical shutte
 I mostly use photo paper developed in reversal chemistry (potassium permanganate + sulfuric acid bleach from [this recipe](https://www.35mmc.com/14/02/2024/the-black-and-white-paper-reversal-process/)); this gives a very nice way to present and frame the picture that was directly in the camera.
 
 As for the use of 120 film, I haven't planned yet to build a film holder that can advance the film, so you need to cut it into sections and shoot them one by one (or build one yourself !!).
+
+
+here some scans (some under dev, solarigraphie, and soon clean scan well dev):
+
+
+-under dev (diy lens)
+
+<img width="900" src="images\scans\scan_failed_dev_1.jpg" />
+-solarigraphie (diy lens)
+
+<img width="700" src="images\scans\solarigraphie.jpg" />
