@@ -1,10 +1,7 @@
 Copyright (c) 2026 labodugo - https://github.com/labodugo/Grey-slice
 Licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+
 --------------------------------------------------------------------------------
-
-Attribution-NonCommercial-ShareAlike 4.0 International
-
-=======================================================================
 
 Creative Commons Corporation ("Creative Commons") is not a law firm and
 does not provide legal services or legal advice. Distribution of
