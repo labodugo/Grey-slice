@@ -18,7 +18,7 @@ To keep things accessible, the camera body is built entirely from stacked layers
 And because the design is simple, it can be easily modified/adapted.
 
 ### Size Consideration
-In this repo, you will find already exported files. I chose the size 6/17.8cm because it's a quarter of a 24/17.8 cm standard photo paper.
+In this repo, you will find already exported files. I chose the size 6/17.8cm because it's a quarter of a 24/17.8 cm standard photo paper, making films easy to source and cheap. 
 
 
 ### Paper Bellows
@@ -204,6 +204,16 @@ Also , its a good idea to add niche on each corner to look troug to see if the w
 <img width="220" src="images/1796484515645602.jpg" />
 
 
+### 6. Attaching tripod plates
+The plate can be harvested from multiple sources: a flash plate, a broken camera, etc.
+
+Before gluing, you need to locate where the hole will be and dig a hole underneath it in the cardboard so the tripod screw can screw completely into the plate.
+
+To glue it in place, I like using epoxy glue, but be careful not to put any near the hole.
+
+<img width="220" src="images/1796484515555.jpg" />
+<img width="220" src="images/1796484515579.jpg" />
+
 
 ## Using Grey-slice
 
@@ -228,16 +238,3 @@ Because the camera currently relies on a lens cap instead of a mechanical shutte
 I mostly use photo paper developed in reversal chemistry (potassium permanganate + sulfuric acid bleach from [this recipe](https://www.35mmc.com/14/02/2024/the-black-and-white-paper-reversal-process/)); this gives a very nice way to present and frame the picture that was directly in the camera.
 
 As for the use of 120 film, I haven't planned yet to build a film holder that can advance the film, so you need to cut it into sections and shoot them one by one (or build one yourself !!).
-
----
-
-To Do
-
-add bellow spec calculator 
-
-
-
----
-make public + Reddit 
----
-
