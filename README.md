@@ -204,6 +204,16 @@ Also , its a good idea to add niche on each corner to look troug to see if the w
 <img width="220" src="images/1796484515645602.jpg" />
 
 
+### 6. Attaching tripod plates
+The plate can be harvested from multiple sources: a flash plate, a broken camera, etc.
+
+Before gluing, you need to locate where the hole will be and dig a hole underneath it in the cardboard so the tripod screw can screw completely into the plate.
+
+To glue it in place, I like using epoxy glue, but be careful not to put any near the hole.
+
+<img width="220" src="images/1796484515555.jpg" />
+<img width="220" src="images/1796484515579.jpg" />
+
 
 ## Using Grey-slice
 
