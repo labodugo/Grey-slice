@@ -1,6 +1,5 @@
-##ToDo
+## ToDo
 
----
 - Allow front standard size to be independent from the back in size (for now it is equal to rear standard height).
 
 - Make large variables to make creating new parts faster and easier? (like `"fW_m_2w_T"` for `film_width + margin + 2*wall - tolerances`) or better nomenclature:
