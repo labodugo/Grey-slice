@@ -18,7 +18,7 @@ To keep things accessible, the camera body is built entirely from stacked layers
 And because the design is simple, it can be easily modified/adapted.
 
 ### Size Consideration
-In this repo, you will find already exported files. I chose the size 6/17.8cm because it's a quarter of a 24/17.8 cm standard photo paper.
+In this repo, you will find already exported files. I chose the size 6/17.8cm because it's a quarter of a 24/17.8 cm standard photo paper, making films easy to source and cheap. 
 
 
 ### Paper Bellows
