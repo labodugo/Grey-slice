@@ -216,6 +216,9 @@ To glue it in place, I like using epoxy glue, but be careful not to put any near
 <img width="220" src="images/1796484515555.jpg" />
 <img width="220" src="images/1796484515579.jpg" />
 
+### 7. Finishing touches 
+
+As grey cardboard will efilatee over time, particularly on sliding part,  I recommande to bevel them and put a little piece of tape on the edge (witch are: dark slide, dark slide lock and all locking bar tips) this smooth the 
 
 ## Using Grey-slice
 
