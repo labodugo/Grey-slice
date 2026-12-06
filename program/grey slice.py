@@ -10,7 +10,7 @@ from solid2 import *
 # File format can be ".svg", ".dxf", or ".pdf"
 file_format = ".pdf"
 # previs = True to generate a .scad file to view the model in OpenSCAD; previs = False to export as the selected file type
-previs = False
+previs = True
 # Location of openscad.exe
 openscad_path = "C:\Program Files\OpenSCAD_2026\openscad.exe"
 
@@ -577,22 +577,22 @@ else:
     +FH_8_P.color("#da74f3ff")  # slide lock handle (preview)
 
          # Rear standard
-    +RS_1.color("#c3e93aff")  # bottom
-    +RS_2_a.color("#90a546ff")  # rod slot
-    +RS_2_b.color("#90a546ff")
-    +RS_2_c.color("#90a546ff") 
-    +RS_2_d.color("#90a546ff")
-    +RS_2_e.color("#90a546ff")
-    +RS_3.color("#c3e93aff")
-    +RS_4.color("#90a546ff")
-    +RS_5.color("#c3e93aff")
-    +RS_6.color("#90a546ff")
-    +RS_7.color("#c3e93aff")
-    +RS_8.color("#90a546ff")  # bellows interface
-    +RS_9_a.color("#657235ff") # rod
-    +RS_9_b.color("#657235ff")
-    +RS_10_a.color("#7f8b50ff")
-    +RS_10_b.color("#7f8b50ff")
+    #+RS_1.color("#c3e93aff")  # bottom
+    #+RS_2_a.color("#90a546ff")  # rod slot
+    #+RS_2_b.color("#90a546ff")
+    #+RS_2_c.color("#90a546ff") 
+    #+RS_2_d.color("#90a546ff")
+    #+RS_2_e.color("#90a546ff")
+    #+RS_3.color("#c3e93aff")
+    #+RS_4.color("#90a546ff")
+    #+RS_5.color("#c3e93aff")
+    #+RS_6.color("#90a546ff")
+    #+RS_7.color("#c3e93aff")
+    #+RS_8.color("#90a546ff")  # bellows interface
+    #+RS_9_a.color("#657235ff") # rod
+    ##+RS_9_b.color("#657235ff")
+    #+RS_10_a.color("#7f8b50ff")
+    #+RS_10_b.color("#7f8b50ff")
 
             # Front standard
     +FS_1.color("#be5f3aff")    # back

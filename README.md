@@ -43,6 +43,10 @@ And modding the back is very easy, like making a deep back to use objects coated
 <img width="300" src="images/1796484515503.jpg" />
 <img width="300" src="images/1796484515478.jpg" />
 
+The locking mechanism of the dark slide can hold it closed or open. It works by having notches on the side of the dark slide and holes on the back to insert a locking bar into
+
+<img width="250" src="images/Capture d'écran 2026-12-06 215839.jpg" />
+
 
 
 ### Ground Glass
@@ -124,7 +128,7 @@ But if you want any other size, the camera's parts are generated using a paramet
    - `tolerance_fine` = tolerance of the locking mechanism
  
 
-When `previs = True`, to choose which part to show or hide, put a `#` at the beginning of the lines you want to hide, and make sure to go to the right section of the code. Putting hashtags on this part will only hide the part in preview mode; when `previs = False`, all parts are exported.
+When `previs = True`, to choose which part to show or hide, put a `#` at the beginning of the lines you want to hide, and make sure to go to the right section of the code (at the end of the program). Putting hashtags on this part will only hide the part in preview mode; when `previs = False`, all parts are exported.
 
 
 
@@ -150,18 +154,28 @@ Files are named using the following logic: `PartName_SliceHeight_PieceIndex.svg`
 ## Build Instructions
 
 ### 1. Tracing the Panels
-If cutting by hand, you can upload the DXF files to a free viewer like [Materlogic](https://materlogic.com/en/dxf-viewer) to get the exact dimensions. Use a pencil and a set square to trace each piece onto your cardboard, ensuring the corners are perfectly square and parallel.
-You can also print all `.pdf` pieces on paper and glue (with a light spray adhesive) the paper onto grey cardboard to see where to cut directly.
+If cutting by hand, you can trace in two ways:
+
+The easiest one is by printing every PDF file on paper (be careful to get the scaling right), then apply spray glue only on the paper, let it dry, and stick it on the grey cardboard. It works great, very reliable, but only if the camera fits on an A4 sheet (and spray the glue doesn't leave residue on the cardboad).
+
+<img width="250" src="images/IMG_20261206_154908.jpg" />
+<img width="250" src="images/IMG_20261206_155832.jpg" />
+<img width="250" src="images/IMG_20261206_161032.jpg" />
+
+You can also upload the DXF files to a free viewer like [Materlogic](https://materlogic.com/en/dxf-viewer) to get the exact dimensions. Use a pencil and a set square to trace each piece onto your cardboard, ensuring the corners are perfectly square and parallel.
+
 
 ### 2. Cutting the Cardboard
 **Safety first:** Always use a metal ruler. A plastic ruler will catch the blade and cut your fingers. 
-*   Do not try to cut through the 3mm cardboard in one pass. Make multiple light passes.
-*   You can use a utility knife for straight lines (don't forget to snap off or replace blades frequently to get cleaner results).
-*   And an X-Acto knife for detailed edges and precise corners.
+-   Do not try to cut through the 3mm cardboard in one pass. Make multiple light passes.
+-   You can use a utility knife for straight lines (don't forget to snap off or replace blades frequently to get cleaner results).
+-   And an X-Acto knife for detailed edges and precise corners.
 
-If you have access to a laser cutter, you can also cut all the parts—or use an online laser-cutting service. (In the next image, I split the larger parts in half to fit more pieces onto each panel.)
+If you have access to a laser cutter, you can also cut all the parts or use an online laser-cutting service. 
 
 <img width="250" src="images/1796500801334.jpg" />
+<img width="250" src="images/IMG_20261206_163136.jpg" />
+<img width="250" src="images/IMG_20261206_171313.jpg" />
 
 
 ### 3. Gluing the Assembly
@@ -218,7 +232,12 @@ To glue it in place, I like using epoxy glue, but be careful not to put any near
 
 ### 7. Finishing touches 
 
-As grey cardboard will efilatee over time, particularly on sliding part,  I recommande to bevel them and put a little piece of tape on the edge (witch are: dark slide, dark slide lock and all locking bar tips) this smooth the 
+As grey cardboard will fray over time, particularly on sliding parts, I recommend beveling them and putting a little piece of tape on the edges (especially on the dark slide, dark slide lock, and all locking bar tips). This smooths the closing movement.
+
+<img width="220" src="images/IMG_20261206_190425.jpg" />
+<img width="220" src="images/IMG_20261206_190445.jpg" />
+
+Also, the holes of the dark slide locking mechanism could need adjustment by lightly enlarging them with an X-Acto knife.
 
 ## Using Grey-slice
 

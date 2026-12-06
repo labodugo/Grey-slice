@@ -24,6 +24,8 @@
 using standard achromatic lenses (in a general section about lenses) and make a housing design practical to hand cut (not too many round pieces)
 
 - (for me) Design and integrate a guillotine shutter with parametric variables for different shutter speeds.
+ 
+
 
 - Rewrite to be pure Python that writes SVG files directly. 
 
