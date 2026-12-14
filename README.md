@@ -10,6 +10,7 @@ And can easily be modified/adapted and built with different materials (like lase
 <img width="250" src="images/1796484515625.jpg" />
 <img width="250" src="images/1796484515602.jpg" />
 <img width="260" src="images/Capture d'écran 2026-12-05 203331.jpg" />
+<img width="500" src="images/1796484515529.jpg" />
 
 ## Features & Design
 
@@ -85,8 +86,6 @@ But other materials could be used if you have the tools or order laser-cut parts
 - Some flat heavy objects (books) or clamps
 - Paintbrush for glue
 
-
-<img width="500" src="images/1796484515529.jpg" />
 
 
 ---
