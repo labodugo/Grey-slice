@@ -10,9 +10,9 @@ from solid2 import *
 # File format can be ".svg", ".dxf", or ".pdf"
 file_format = ".pdf"
 # previs = True to generate a .scad file to view the model in OpenSCAD; previs = False to export as the selected file type
-previs = True
-# Location of openscad.exe
-openscad_path = "C:/Program Files/OpenSCAD_2026/openscad.exe"
+previs = False
+# Location of openscad.exe !!! only use slash "/"  using antislash "\"  will do an error, pdf export will only work in 2025.08.17 or later
+openscad_path = "D:/Programmes/openszcad 2026/OpenSCAD/openscad.exe"
 
 # All measurements are in mm
 film_height = 60

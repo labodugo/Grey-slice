@@ -10,7 +10,7 @@ And can easily be modified/adapted and built with different materials (like lase
 <img width="250" src="images/1796484515625.jpg" />
 <img width="250" src="images/1796484515602.jpg" />
 <img width="260" src="images/Capture d'écran 2026-12-05 203331.jpg" />
-<img width="500" src="images/1796484515529.jpg" />
+<img width="300" src="images/1796484515529.jpg" />
 
 ## Features & Design
 
@@ -106,13 +106,10 @@ But if you want any other size, the camera's parts are generated using a paramet
 1. Install [Python](https://www.python.org/)
 2. Install [SolidPython2](https://github.com/jeff-dh/SolidPython)
 3. Install [OpenSCAD](https://openscad.org/) (2025.08.17 or later for PDF export; the last stable version is from 2021)
-4. Install [VS Code](https://code.visualstudio.com/) (optional)
-5. Install Python and OpenSCAD extensions on VS Code (optional)
 
-(It should be possible to run the program with fewer installs)
 
-**Running the program:**
-1. Open the program folder inside VS Code (or your preferred editor) and then the program file, and modify the variables for your desired camera size and other parameters:
+**Running the program:** (on windows)
+1. Modify the variables for your desired camera size and other parameters:
    - `file_format`: Can be `".dxf"`, `".svg"`, or `".pdf"`
    - `previs = False` will output the files in ordered folders; `True` will generate a `.scad` file to preview in OpenSCAD
    - `openscad_path` = put the path to the OpenSCAD `.exe` like `"D:\Programmes\openscad\openscad.exe"`
@@ -132,11 +129,13 @@ When `previs = True`, to choose which part to show or hide, put a `#` at the beg
 
 
 <p align="center">
-  <img width="400" src="images/Capture d'écran 2026-12-05 204823.jpg" />
+  <img width="400" src="images/Capture d'écran 2026-12-14 103345.jpg" />
 </p>
 
 
-3. Run the script.
+
+2. Go to the program locatrion, type cmd on the path, press enter.
+3. Type "python Grey_Slice.py" and press enter
 4. The program will output organized folders containing SVG/DXF/PDF files for each slice in the program location.
 
 **File nomenclature:**
@@ -270,7 +269,7 @@ As for the use of 120 film, I haven't planned yet to build a film holder that ca
 here some scans (some under dev, solarigraphie, and soon clean scan well dev):
 
 
--under dev (diy lens)
+-under 1st dev (diy lens)
 
 <img width="900" src="images\scans\scan_failed_dev_1.jpg" />
 -solarigraphie (diy lens)
