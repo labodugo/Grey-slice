@@ -206,6 +206,10 @@ The bellows are made from thick black Canson paper (160-200g).
 
 6. Glue the bellows to the front and rear standards using wood glue, then seal the edges with black electrical tape to prevent any light leaks between the standards and the bellows.
 
+
+
+(photo du joint)
+
 ### 5. Making the Ground Glass
 The easiest way is to use tracing paper, but because it's so flimsy, it will not be perfectly flat, so the focusing could be off.
 
