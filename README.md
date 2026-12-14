@@ -135,7 +135,13 @@ When `previs = True`, to choose which part to show or hide, put a `#` at the beg
 
 
 2. Go to the program locatrion, type cmd on the path, press enter.
+<p align="center">
+  <img width="400" src="images/Capture d'écran 2026-12-14 104807.jpg" />
+</p>
 3. Type "python Grey_Slice.py" and press enter
+<p align="center">
+  <img width="400" src="images/Capture d'écran 2026-12-14 104852.jpg" />
+</p>
 4. The program will output organized folders containing SVG/DXF/PDF files for each slice in the program location.
 
 **File nomenclature:**
