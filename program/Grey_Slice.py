@@ -12,7 +12,7 @@ file_format = ".pdf"
 # previs = True to generate a .scad file to view the model in OpenSCAD; previs = False to export as the selected file type
 previs = True
 # Location of openscad.exe
-openscad_path = "C:\Program Files\OpenSCAD_2026\openscad.exe"
+openscad_path = "C:/Program Files/OpenSCAD_2026/openscad.exe"
 
 # All measurements are in mm
 film_height = 60
