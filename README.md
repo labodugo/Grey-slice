@@ -194,7 +194,7 @@ Wood glue (PVA) is cheap and works perfectly for grey cardboard.
 
 
 ### 4. Making the Bellows
-The bellows are made from thick black Canson paper (160-200g).
+The bellows are made from thick black Canson paper (I used 170g).
 
 1. Generate your bellows pattern using quotation frome the bellow_quotation.txt. (I used the calculator at [apenasimagens.com](https://apenasimagens.com/en/bellows-project-tailor-made-for-you/), it costs 25,00 BRL (≈4€50) but provides a custom pattern).
 2. Slice the pattern into multiple A4 sheets, print them, and tape them together.
