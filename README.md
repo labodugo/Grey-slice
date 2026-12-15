@@ -264,6 +264,26 @@ even the ULF version, like 20/50cm, can fit in a big bag, with the tripod on the
  
 
 
+### Lens recommandations (part not finished) ### 
+Commercial lens who cover the 188mm film diagonal (for the pre exported vertion) can be quite expensive, and diy alternative can offer quite interesting and good results (and cheap!)
+
+#pin hole#
+The absolute simplest and cheapest one is juste a pin hole (you can get more info on https://mrpinhole.com/calcpinh.php)
+(be aware that the f' stop will change depending on the bellow extension 
+
+#simple lens# 
+a simple bi-concex lense is verry cheap and work verry well (but not sharp at all) 
+
+#achromatic lens#
+achromatic lens is 2 lens glue together, it's a verry commun désigne who is designed to correct for chromatic aberration compared to simple lens
+
+# sudo rapid rectilinear #
+the classical rapid rectilinear lens is simply two concave-convex lens arranged in a symmetric manner, 
+this arrangement makes it rectilinear (straight line all over the coverage)
+but the most commun achromatic lens are bi-concex, so will not perform as well as real rapid rectilinear.
+
+
+
 ### Film Recommendations
 Because the camera currently relies on a lens cap instead of a mechanical shutter (for now), exposure times need to be long. So a very low ISO is helpful.
 
