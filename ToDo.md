@@ -1,5 +1,8 @@
 ## ToDo
 
+
+-add link to the repo on the exports 
+
 - Allow front standard size to be independent from the back in size (for now it is equal to rear standard height).
 
 - Make large variables to make creating new parts faster and easier? (like `"fW_m_2w_T"` for `film_width + margin + 2*wall - tolerances`) or better nomenclature:
@@ -18,6 +21,11 @@
   (first, second, third wall from the inside)
 
 
+- for pdf export, combine all part of the same layer on one sheet.
+
+- for pdf export, combine all exported pdf in one to print everything at once. 
+
+
 - Integrate a bellows pattern generator directly into the Python script (for now, paid online generator) or find another way
 
 - (for me) Include my DIY lens plans 
@@ -25,7 +33,6 @@ using standard achromatic lenses (in a general section about lenses) and make a 
 
 - (for me) Design and integrate a guillotine shutter with parametric variables for different shutter speeds.
  
-
 
 - Rewrite to be pure Python that writes SVG files directly. 
 
