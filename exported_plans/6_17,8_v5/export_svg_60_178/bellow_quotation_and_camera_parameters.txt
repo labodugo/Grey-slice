@@ -1,0 +1,24 @@
+https://apenasimagens.com/en/bellows-project-tailor-made-for-you/
+
+Fh = 105.0
+Fw = 223.0
+
+Lh = 105.0
+Lw = 105.0
+
+Ft = 25.0
+Lt = 15.0
+Bt = 20.0
+
+film_height = 60
+film_length = 178
+wall_thickness = 10.0
+sheet_thickness = 3
+lens_plate_hole_diameter = 10.0
+bypass_hole_too_big = False
+margin_film = 10.0
+tolerance_between_parts = 1.0
+tolerance_fine = 0.25
+bellows_margin = 2.5
+
+                
