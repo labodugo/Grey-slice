@@ -3,6 +3,8 @@
 
 -add link to the repo on the exports 
 
+-Calculate cost of the camera (grey cardboard+ paper, plates,)   
+
 - Allow front standard size to be independent from the back in size (for now it is equal to rear standard height).
 
 - Make large variables to make creating new parts faster and easier? (like `"fW_m_2w_T"` for `film_width + margin + 2*wall - tolerances`) or better nomenclature:
@@ -31,7 +33,7 @@
 - (for me) Include my DIY lens plans 
 using standard achromatic lenses (in a general section about lenses) and make a housing design practical to hand cut (not too many round pieces)
 
-- (for me) Design and integrate a guillotine shutter with parametric variables for different shutter speeds.
+- (for me) Design and integrate a guillotine shutter with parametric variables for different shutter speeds. (who is part of the lens or external..)
  
 
 - Rewrite to be pure Python that writes SVG files directly. 
