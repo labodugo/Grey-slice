@@ -12,6 +12,8 @@ And can easily be modified/adapted and built with different materials (like lase
 <img width="260" src="images/Capture d'écran 2026-12-05 203331.jpg" />
 <img width="300" src="images/1796484515529.jpg" />
 
+(images of the camera is not exactly the official design, the font standards is bigger to use my already existing lens plate)
+
 ## Features & Design
 
 ### Build Principle
