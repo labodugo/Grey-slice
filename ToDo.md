@@ -42,7 +42,7 @@ using standard achromatic lenses (in a general section about lenses) and make a 
 
 - Make a film back that uses 120 film (only using 2 parts, sandwiched using back locking bars?)
 
-- Message the guy from the online bellows calculator to see if I can put the pattern for the 6/17.8 freely on the repo (and pre-cut it into multiple A4 sheets easy to align with alignment lines)
+
 
 - Make a PDF that names every measurement and make the program create a `.txt` with every measurement 
 
