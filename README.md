@@ -279,13 +279,6 @@ a simple bi-concex lense is verry cheap and work verry well (but not sharp at al
 #### - achromatic lens ####
 achromatic lens is 2 lens glue together, it's a verry commun désigne who is designed to correct for chromatic aberration compared to simple lens
 
-#### - sudo rapid rectilinear ####
-the classical rapid rectilinear lens is simply two concave-convex lens arranged in a symmetric manner, 
-this arrangement makes it rectilinear (no distortion)
-but the most commun achromatic lens are bi-concex, so will not perform as well as real rapid rectilinear.
-
-
-
 
 ### Film Recommendations
 Because the camera currently relies on a lens cap instead of a mechanical shutter (for now), exposure times need to be long. So a very low ISO is helpful.
