@@ -28,7 +28,7 @@
 - for pdf export, combine all exported pdf in one to print everything at once. 
 
 
-- Integrate a bellows pattern generator directly into the Python script (for now, paid online generator) or find another way
+- Integrate a bellows pattern generator directly into the Python script
 
 - (for me) Include my DIY lens plans 
 using standard achromatic lenses (in a general section about lenses) and make a housing design practical to hand cut (not too many round pieces)
