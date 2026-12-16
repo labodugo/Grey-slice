@@ -198,7 +198,7 @@ Wood glue (PVA) is cheap and works perfectly for grey cardboard.
 ### 4. Making the Bellows
 The bellows are made from thick black Canson paper (I used 170g).
 
-1. Generate your bellows pattern using quotation frome the bellow_quotation.txt. (I used the calculator at [apenasimagens.com](https://apenasimagens.com/en/bellows-project-tailor-made-for-you/), it costs 25,00 BRL (≈4€50) but provides a custom pattern).
+1. Generate your bellows pattern using quotation frome the bellow_quotation.txt. (I used the calculator at [apenasimagens.com](https://apenasimagens.com/en/bellows-project-tailor-made-for-you/), it costs 25,00 BRL (≈4€50) and provides a custom pattern) (or just get the pre sliced bellow if building the pre expported files).
 2. Slice the pattern into multiple A4 sheets, print them, and tape them together.
 3. Tape the pattern over your black paper and trace the folding lines using a ballpoint pen. **Press lightly**, just enough to score the paper without tearing it. (If the pattern is larger than your paper, glue multiple sheets together).
 4. Cut out the exterior shape. 
@@ -261,25 +261,25 @@ even the ULF version, like 20/50cm, can fit in a big bag, with the tripod on the
 <img width="320" src="images/1796484515455.jpg" />
 <img width="320" src="images/1796484515402.jpg" />
 
-<img width="420" src="first prototype (20-50cm)/1796484515356.jpg" />
-<img width="300" src="first prototype (20-50cm)/1796484515378.jpg" />
+<img width="420" src="prototype\20_50_cm/1796484515356.jpg" />
+<img width="300" src="prototype\20_50_cm/1796484515378.jpg" />
  
 
 
 ### Lens recommandations (part not finished) ### 
 Commercial lens who cover the 188mm film diagonal (for the 6/17.8cm version ) can be quite expensive, and diy alternative can offer quite interesting and good results (and cheap!)
 
-#### pin hole ####
+#### - pin hole ####
 The absolute simplest and cheapest one is juste a pin hole (you can get more info on https://mrpinhole.com/calcpinh.php)
 (be aware that the f' stop will change depending on the bellow extension 
 
-#### simple lens #### 
+#### - simple lens #### 
 a simple bi-concex lense is verry cheap and work verry well (but not sharp at all) 
 
-#### achromatic lens ####
+#### - achromatic lens ####
 achromatic lens is 2 lens glue together, it's a verry commun désigne who is designed to correct for chromatic aberration compared to simple lens
 
-#### sudo rapid rectilinear ####
+#### - sudo rapid rectilinear ####
 the classical rapid rectilinear lens is simply two concave-convex lens arranged in a symmetric manner, 
 this arrangement makes it rectilinear (no distortion)
 but the most commun achromatic lens are bi-concex, so will not perform as well as real rapid rectilinear.
