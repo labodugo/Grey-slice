@@ -267,7 +267,7 @@ even the ULF version, like 20/50cm, can fit in a big bag, with the tripod on the
 
 
 ### Lens recommandations (part not finished) ### 
-Commercial lens who cover the 188mm film diagonal (for the 6/17.8cm version ) can be quite expensive, and diy alternative can offer quite interesting and good results (and cheap!)
+Commercial lens who cover the 188mm film diagonal (for the 6/17.8cm version ) can be quite expensive, and diy alternative can offer quite interesting result (and cheap!).
 
 #### - pin hole ####
 The absolute simplest and cheapest one is juste a pin hole (you can get more info on https://mrpinhole.com/calcpinh.php)
@@ -277,7 +277,7 @@ The absolute simplest and cheapest one is juste a pin hole (you can get more inf
 a simple bi-concex lense is verry cheap and work verry well (but not sharp at all) 
 
 #### - achromatic lens ####
-achromatic lens is 2 lens glue together, it's a verry commun désigne who is designed to correct for chromatic aberration compared to simple lens
+achromatic lens is 2 lens glue together, it's a verry commun design made to correct for chromatic aberration.
 
 
 ### Film Recommendations
