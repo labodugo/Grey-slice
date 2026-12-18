@@ -126,7 +126,8 @@ But if you want any other size, the camera's parts are generated using a paramet
    - `tolerance_fine` = tolerance of the locking mechanism
  
 
-When `previs = True`, to choose which part to show or hide, put a `#` at the beginning of the lines you want to hide, and make sure to go to the right section of the code (at the end of the program). Putting hashtags on this part will only hide the part in preview mode; when `previs = False`, all parts are exported.
+When `previs = True`, to choose which part to show or hide, put a `#` at the beginning of the lines you want to hide, and make sure to go to the right section of the code (at the end of the program). Putting hashtags on this part will only hide the part in preview mode.
+ when `previs = False`, all parts are exported.
 
 
 
@@ -162,7 +163,7 @@ Files are named using the following logic: `PartName_SliceHeight_PieceIndex.svg`
 ### 1. Tracing the Panels
 If cutting by hand, you can trace in two ways:
 
-The easiest one is by printing every PDF file on paper (be careful to get the scaling right), then apply spray glue only on the paper, let it dry, and stick it on the grey cardboard. It works great, very reliable, but only if the camera fits on an A4 sheet (and spray the glue doesn't leave residue on the cardboad).
+The easiest one is by printing every PDF file on paper (be careful to get the scaling right), then apply spray glue only on the paper, let it dry, and stick it on the grey cardboard. It works great, very reliable, but only if the camera fits on an A4 sheet.
 
 <img width="250" src="images/IMG_20261206_154908.jpg" />
 <img width="250" src="images/IMG_20261206_155832.jpg" />
