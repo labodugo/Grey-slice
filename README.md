@@ -11,6 +11,8 @@ And can easily be modified/adapted and built with different materials (like lase
 <img width="250" src="images/1796484515602.jpg" />
 <img width="260" src="images/Capture d'écran 2026-12-05 203331.jpg" />
 <img width="300" src="images/1796484515529.jpg" />
+<img width="300" src="images/posi paper scan .jpeg" />
+
 
 (images of the camera is not exactly the official design, the font standards is bigger to fit my already existing lens plates)
 
@@ -295,6 +297,14 @@ here some scans (some under dev, solarigraphie, and soon clean scan well dev):
 -under 1st dev (diy lens)
 
 <img width="900" src="images\scans\scan_failed_dev_1.jpg" />
+
+
+-paper dev as positiv (135mm commercial lens) (bad scan)
+
+<img width="700" src="images\scans\posi_scan.jpeg" />
+
+
 -solarigraphie (diy lens)
 
 <img width="700" src="images\scans\solarigraphie.jpg" />
+
