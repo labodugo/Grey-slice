@@ -20,22 +20,22 @@ And can easily be modified/adapted and built with different materials (like lase
 
 # chapiter 
 
-[- general presentation](https://github.com/labodugo/Grey-slice#features--design)
+[- General presentation](https://github.com/labodugo/Grey-slice#features--design)
 
 
-[To build it yourself](https://github.com/labodugo/Grey-slice#materials--tools)
+[- To build it yourself](https://github.com/labodugo/Grey-slice#materials--tools)
 
 
-- [material and tool](https://github.com/labodugo/Grey-slice#materials--tools)
+- [Material and tool](https://github.com/labodugo/Grey-slice#materials--tools)
 
 
-- [getting the blueprint](https://github.com/labodugo/Grey-slice#getting-the-plan)
+- [Getting the blueprint](https://github.com/labodugo/Grey-slice#getting-the-plan)
 
 
-- [build instructions/recommandations](https://github.com/labodugo/Grey-slice#build-instructions)
+- [Build instructions/recommandations](https://github.com/labodugo/Grey-slice#build-instructions)
 
 
-[using it](https://github.com/labodugo/Grey-slice#using-grey-slice)
+[- Using it](https://github.com/labodugo/Grey-slice#using-grey-slice)
 
 ## Features & Design
 
