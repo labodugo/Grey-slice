@@ -16,6 +16,13 @@ And can easily be modified/adapted and built with different materials (like lase
 
 (images of the camera is not exactly the official design, the font standards is bigger to fit my already existing lens plates)
 
+
+
+# chapiter 
+
+[building instructions](https://github.com/labodugo/Grey-slice#materials--tools)
+
+
 ## Features & Design
 
 ### Build Principle
