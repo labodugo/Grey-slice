@@ -20,7 +20,7 @@ And can easily be modified/adapted and built with different materials (like lase
 
 # chapiter 
 
-[general presentation](https://github.com/labodugo/Grey-slice#features--design)
+[- general presentation](https://github.com/labodugo/Grey-slice#features--design)
 
 
 [To build it yourself](https://github.com/labodugo/Grey-slice#materials--tools)
