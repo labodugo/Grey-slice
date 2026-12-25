@@ -23,7 +23,7 @@ And can easily be modified/adapted and built with different materials (like lase
 [To build it yourself](https://github.com/labodugo/Grey-slice#materials--tools)
 
 
-[material and tool](https://github.com/labodugo/Grey-slice#materials--tools)
+- [material and tool](https://github.com/labodugo/Grey-slice#materials--tools)
 
 
 [getting the blueprint](https://github.com/labodugo/Grey-slice#getting-the-plan)
