@@ -14,7 +14,8 @@ And can easily be modified/adapted and built with different materials (like lase
 <img width="300" src="images/posi paper scan .jpeg" />
 
 
-(images of the camera is not exactly the official design, the font standards is bigger to fit my already existing lens plates)
+(images of the camera is not exactly the official design, the font standards is bigger to fit my already existing lens plates
+and the split light where a test who were not verry concluant)
 
 
 
