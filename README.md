@@ -1,7 +1,7 @@
 # Grey-slice  
 
 A mostly accessible, parametric, DIY medium/large format field camera that can be built with basic tools, stacked grey cardboard, and paper.
-And can easily be modified/adapted and built with different materials (like laser-cut acrylic panels).
+And it can easily be modified/adapted and built with different materials (like laser-cut acrylic panels).
 
 
 ---
@@ -14,12 +14,11 @@ And can easily be modified/adapted and built with different materials (like lase
 <img width="300" src="images/posi paper scan .jpeg" />
 
 
-(images of the camera is not exactly the official design, the font standards is bigger to fit my already existing lens plates
-and the split light where a test who were not verry concluant)
+(Images of the camera are not exactly the official design, the front standards are bigger to fit my already existing lens plates)
 
 
 
-# chapiter 
+# Chapters 
 
 [- General presentation](https://github.com/labodugo/Grey-slice#features--design)
 
@@ -27,13 +26,13 @@ and the split light where a test who were not verry concluant)
 [- To build it yourself](https://github.com/labodugo/Grey-slice#materials--tools)
 
 
-- [Material and tool](https://github.com/labodugo/Grey-slice#materials--tools)
+- [Materials and tools](https://github.com/labodugo/Grey-slice#materials--tools)
 
 
 - [Getting the blueprint](https://github.com/labodugo/Grey-slice#getting-the-plan)
 
 
-- [Build instructions/recommandations](https://github.com/labodugo/Grey-slice#build-instructions)
+- [Build instructions/recommendations](https://github.com/labodugo/Grey-slice#build-instructions)
 
 
 [- Using it](https://github.com/labodugo/Grey-slice#using-grey-slice)
@@ -70,14 +69,14 @@ And modding the back is very easy, like making a deep back to use objects coated
 <img width="300" src="images/1796484515503.jpg" />
 <img width="300" src="images/1796484515478.jpg" />
 
-The locking mechanism of the dark slide can hold it closed or open. It works by having notches on the side of the dark slide and holes on the back to insert a locking bar into
+The locking mechanism of the dark slide can hold it closed or open. It works by having notches on the side of the dark slide and holes on the back to insert a locking bar into.
 
 <img width="250" src="images/Capture d'écran 2026-12-06 215839.jpg" />
 
 
 
 ### Ground Glass
-The ground glass can simply be made from tracing paper, but it is quite flimsy, or from a ground acrylic sheet. Glass could also be used, but it is too complicated/expensive for the project.
+The ground glass can simply be made from tracing paper, though it is quite flimsy, or from a ground acrylic sheet. Glass could also be used, but it is too complicated/expensive for the project.
 
 
 ### Interchangeable Lens Boards
@@ -108,7 +107,7 @@ But other materials could be used if you have the tools or order laser-cut parts
 - Utility knife
 - Precision craft knife
 - Precise pencil
-- Ball point pen
+- Ballpoint pen
 - Some flat heavy objects (books) or clamps
 - Paintbrush for glue
 
@@ -134,7 +133,7 @@ But if you want any other size, the camera's parts are generated using a paramet
 3. Install [OpenSCAD](https://openscad.org/) (2025.08.17 or later for PDF export; the last stable version is from 2021)
 
 
-**Running the program:** (on windows)
+**Running the program:** (on Windows)
 1. Modify the variables for your desired camera size and other parameters:
    - `file_format`: Can be `".dxf"`, `".svg"`, or `".pdf"`
    - `previs = False` will output the files in ordered folders; `True` will generate a `.scad` file to preview in OpenSCAD
@@ -151,7 +150,7 @@ But if you want any other size, the camera's parts are generated using a paramet
  
 
 When `previs = True`, to choose which part to show or hide, put a `#` at the beginning of the lines you want to hide, and make sure to go to the right section of the code (at the end of the program). Putting hashtags on this part will only hide the part in preview mode.
- when `previs = False`, all parts are exported.
+When `previs = False`, all parts are exported.
 
 
 
@@ -161,7 +160,7 @@ When `previs = True`, to choose which part to show or hide, put a `#` at the beg
 
 
 
-2. Go to the program locatrion, type cmd on the path, press enter.
+2. Go to the program location, type cmd in the path, press enter.
 <p align="center">
   <img width="400" src="images/Capture d'écran 2026-12-14 104807.jpg" />
 </p>
@@ -223,7 +222,7 @@ Wood glue (PVA) is cheap and works perfectly for grey cardboard.
 ### 4. Making the Bellows
 The bellows are made from thick black Canson paper (I used 170g).
 
-1. Generate your bellows pattern using quotation frome the bellow_quotation.txt. (I used the calculator at [apenasimagens.com](https://apenasimagens.com/en/bellows-project-tailor-made-for-you/), it costs 25,00 BRL (≈4€50) and provides a custom pattern) (or just get the pre sliced bellow if building the pre expported files).
+1. Generate your bellows pattern using quotation from the bellow_quotation.txt. (I used the calculator at [apenasimagens.com](https://apenasimagens.com/en/bellows-project-tailor-made-for-you/), it costs 25,00 BRL (≈€4.50) and provides a custom pattern) (or just get the pre-sliced bellow if building the pre-exported files).
 2. Slice the pattern into multiple A4 sheets, print them, and tape them together.
 3. Tape the pattern over your black paper and trace the folding lines using a ballpoint pen. **Press lightly**, just enough to score the paper without tearing it. (If the pattern is larger than your paper, glue multiple sheets together).
 4. Cut out the exterior shape. 
@@ -249,7 +248,7 @@ Another way is to buy a transparent acrylic sheet that you cut and grind yoursel
 Glass could also be used, though it's maybe overkill for the project.
 
 One thing to keep in mind: the film plane is located at the red part in the image, so the tracing paper needs to be glued there, and the ground face of the acrylic plate needs to be glued against it.
-Also , its a good idea to add niche on each corner to look troug to see if the whole film is coverd by the lens.
+Also, it's a good idea to add a notch on each corner to look through to see if the whole film is covered by the lens.
 
 <img width="320" src="images/Capture d'écran 2026-12-05 230417.jpg" />
 <img width="220" src="images/1796484515645602.jpg" />
@@ -280,7 +279,7 @@ Also, the holes of the dark slide locking mechanism could need adjustment by lig
 Because the camera is made of paper and cardboard, it is not weather-sealed and must be stored in a relatively dry environment. However, its material makes it easy to repair, patch, or reglue if damaged.
 
 ### Transport 
-The bellows make the camera relatively compact when folded and with a mini tripod, the 6/18cm version can fit in a small camera bag,
+The bellows make the camera relatively compact when folded and with a mini tripod, the 6/18cm version can fit in a small camera bag;
 even the ULF version, like 20/50cm, can fit in a big bag, with the tripod on the side, and other accessories in a small bag.
 
 <img width="320" src="images/1796484515455.jpg" />
@@ -291,18 +290,18 @@ even the ULF version, like 20/50cm, can fit in a big bag, with the tripod on the
  
 
 
-### Lens recommandations (part not finished) ### 
-Commercial lens who cover the 188mm film diagonal (for the 6/17.8cm version ) can be quite expensive, and diy alternative can offer quite interesting result (and cheap!).
+### Lens recommendations ### 
+Commercial lenses that cover the 188mm film diagonal (for the 6/17.8cm version) can be quite expensive, and DIY alternatives can offer quite interesting results (and cheap!).
 
-#### - pin hole ####
-The absolute simplest and cheapest one is juste a pin hole (you can get more info on https://mrpinhole.com/calcpinh.php)
-(be aware that the f' stop will change depending on the bellow extension 
+#### - Pinhole ####
+The absolute simplest and cheapest one is just a pinhole (you can get more info at https://mrpinhole.com/calcpinh.php).
+(Be aware that the f-stop will change depending on the bellows extension.)
 
-#### - simple lens #### 
-a simple bi-concex lense is verry cheap and work verry well (but not sharp at all) 
+#### - Simple lens #### 
+A simple bi-convex lens is very cheap and works very well (but not sharp at all).
 
-#### - achromatic lens ####
-achromatic lens is 2 lens glue together, it's a verry commun design made to correct for chromatic aberration.
+#### - Achromatic lens ####
+An achromatic lens is 2 lenses glued together; it's a very common design made to correct for chromatic aberration.
 
 
 ### Film Recommendations
@@ -313,20 +312,19 @@ I mostly use photo paper developed in reversal chemistry (potassium permanganate
 As for the use of 120 film, I haven't planned yet to build a film holder that can advance the film, so you need to cut it into sections and shoot them one by one (or build one yourself !!).
 
 
-here some scans (some under dev, solarigraphie, and soon clean scan well dev):
+Here are some scans (some under-dev, solarigraphy, and soon clean scans well-dev):
 
 
--under 1st dev (diy lens)
+- Under 1st dev (DIY lens)
 
 <img width="900" src="images\scans\scan_failed_dev_1.jpg" />
 
 
--paper dev as positiv (135mm commercial lens) (bad scan)
+- Paper dev as positive (135mm commercial lens) (bad scan)
 
 <img width="700" src="images\scans\posi_scan.jpeg" />
 
 
--solarigraphie (diy lens)
+- Solarigraphy (DIY lens)
 
 <img width="700" src="images\scans\solarigraphie.jpg" />
-
