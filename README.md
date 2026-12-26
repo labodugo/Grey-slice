@@ -334,6 +334,9 @@ Here are some scans :
 
 
 My Social: 
+
 IG : @labodugo
+
 Reddit: u/autruchedor 
+
 mail: labodugo@proton.me
