@@ -328,3 +328,12 @@ Here are some scans :
 - Solarigraphy (DIY lens)
 
 <img width="700" src="images\scans\solarigraphie.jpg" />
+
+
+
+
+
+My Social: 
+IG : @labodugo
+Reddit: u/autruchedor 
+mail: labodugo@proton.me
