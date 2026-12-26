@@ -312,7 +312,7 @@ I mostly use photo paper developed in reversal chemistry (potassium permanganate
 As for the use of 120 film, I haven't planned yet to build a film holder that can advance the film, so you need to cut it into sections and shoot them one by one (or build one yourself !!).
 
 
-Here are some scans (some under-dev, solarigraphy, and soon clean scans well-dev):
+Here are some scans :
 
 
 - Under 1st dev (DIY lens)
