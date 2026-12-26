@@ -1,6 +1,6 @@
 Generally, getting into large format, panoramic or ULF means dealing with expensive bodies or needing specialised tools (like woodworking gear or a 3D printer that not everyone has at home) for a DIY build.
 
-BUT it turns out you can build a genuinely capable, full-movement, light tight custom medium/large format field camera out of stacked grey cardboard, wood glue, and a folded paper bellows. It requires no particular building skills and only basic tools (with only tripode plate you might need to buy onlyne).
+ So i tried to made one with basic tool, and after few prototype i finally it turns out genuinely capable, full-movement, light tight custom medium/large format field camera out of stacked grey cardboard, wood glue, and a folded paper bellows. It requires no particular building skills and only basic tools (with only tripode plate you might need to buy onlyne).
 
 Because the design is parametric, you can customise the camera to any film format and tweak parameters to make it lighter or more rugged. Its independent front and rear standards are keep it  simple by mounting on two tripods (or other fixture), and exposures are made either with a lens cap or a lens shutter. 
 Right now it’s best suited for paper negatives or positives because it rely on double sided tape to hold the flm in place (film migth be too delicate to tapes theme lije this.
