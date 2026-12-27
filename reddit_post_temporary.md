@@ -13,3 +13,22 @@ I’ve put everything in a GitHub repo including pre-exported 6/17.8 cm files (c
 You can print the ready to print plans to test the concept right away without running the script, or adjust the parameters to build your own size!
 
 Check it out here! : https://github.com/labodugo/Grey-slice
+
+
+
+
+
+
+v2
+
+A mostly accessible, parametric, DIY medium/large format field camera that can be built with basic tools, stacked grey cardboard, and paper.
+
+
+Even tho the design is simple as possible it is capable of full movements, removable back, dark slide locking mechanism.
+
+If you want to build it in the simplest way possible you can download pre exported pdf files in the repo to start cutting, the pre exported size is 6/17.8, and is meant to be used with 24/17.8 photo paper sheet cut in 4,
+or change the parameters of the programme to export the size you want.
+
+
+
+Check it out here! : https://github.com/labodugo/Grey-slice
