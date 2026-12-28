@@ -21,14 +21,12 @@ Check it out here! : https://github.com/labodugo/Grey-slice
 
 v2
 
-A mostly accessible, parametric, DIY medium/large format field camera that can be built with basic tools, stacked grey cardboard, and paper.
+Grey-slice mostly accessible, parametric, DIY medium/large format field camera that can be built with basic tools, stacked grey cardboard, and paper.
+
+Even tho the design is simple as possible it is capable of full movements,have a interchangable  back and dark slide locking mechanism.
+
+If you want to build it in the simplest way possible you can download pre exported pdf files in the repo to start cutting, the pre exported size is 6/17.8, it is meant to be used with 24/17.8 photo paper sheet cut in 4,
+or change the parameters of the programme to see a the size you want.
 
 
-Even tho the design is simple as possible it is capable of full movements, removable back, dark slide locking mechanism.
-
-If you want to build it in the simplest way possible you can download pre exported pdf files in the repo to start cutting, the pre exported size is 6/17.8, and is meant to be used with 24/17.8 photo paper sheet cut in 4,
-or change the parameters of the programme to export the size you want.
-
-
-
-Check it out here! : https://github.com/labodugo/Grey-slice
+You can find the repo here with the programme, the pre exported files and how to build it with other detail!: https://github.com/labodugo/Grey-slice
