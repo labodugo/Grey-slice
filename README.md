@@ -14,7 +14,7 @@ And it can easily be modified/adapted and built with different materials (like l
 <img width="300" src="images/posi paper scan .jpeg" />
 
 
-(Images of the camera are not exactly the official design, the front standards are bigger to fit my already existing lens plates)
+(Images of the camera are not exactly the official design, the front standards are bigger to fit my already existing lens plates and the middle plate of the ballows are too big)
 
 
 
@@ -315,7 +315,7 @@ As for the use of 120 film, I haven't planned yet to build a film holder that ca
 Here are some scans :
 
 
-- Under 1st dev (DIY lens)
+- Unde-dev photo paper dev as posi (DIY lens)
 
 <img width="900" src="images\scans\scan_failed_dev_1.jpg" />
 
@@ -328,6 +328,10 @@ Here are some scans :
 - Solarigraphy (DIY lens)
 
 <img width="700" src="images\scans\solarigraphie.jpg" />
+
+-35mm Ilford SFX taped in place,
+<img width="700" src="images\scans\blablab Ilford blabla" />
+
 
 
 
