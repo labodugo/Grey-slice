@@ -337,6 +337,6 @@ My Social:
 
 IG : [@labodugo](https://www.instagram.com/labodugo?bqrl=YXlkNXluaDJvMTBq)
 
-Reddit: u/autruchedor 
+Reddit: [u/autruchedor](https://www.reddit.com/u/autruchedor/s/Nh3hz6bo4m)
 
 mail: labodugo@proton.me
