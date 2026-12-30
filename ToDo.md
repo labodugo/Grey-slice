@@ -1,5 +1,6 @@
 ## ToDo
 
+-add parameters to remove the slide locking mechanism 
 
 -add link to the repo on the exports 
 
