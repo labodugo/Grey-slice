@@ -46,7 +46,6 @@ And because the design is simple, it can be easily modified/adapted.
 ### Size Consideration
 In this repo, you will find already exported files. I chose the size 6/17.8cm because it's a quarter of a 24/17.8 cm standard photo paper, making films easy to source and cheap. 
 
-
 ### Paper Bellows
 Using a DIY paper bellows provides full lens movements and the ability to change focal lengths. While made of paper, it is inexpensive, easy to fold, and simple to patch/reinforce with black tape.
 
@@ -140,7 +139,7 @@ But if you want any other size, the camera's parts are generated using a paramet
    - `openscad_path` = put the path to the OpenSCAD `.exe` like `"D:\Programmes\openscad\openscad.exe"`
    - `film_height` = height of the film in mm (you can invert height and length to put the film holder slit on the side)
    - `film_length` = //
-   - `wall_thickness` = thickness of the wall, "light seal", and locking bars
+   - `wall_thickness` = thickness of the wall, "light seal", and locking bars and slide smocking mechanism, If the wall is smaller than 1cm I recommande to not include the slide lock mechanism. (by editing the file manually for now)
    - `sheet_thickness` = thickness of your grey cardboard 
    - `lens_plate_hole_diameter` = diameter of the hole to fit your lens 
    - `bypass_hole_too_big` = if the hole is too big and would collide with other parts (like the lens plate locking rod), it will show an error message directly on the lens plate, but if you know what you're doing you can change the parameter from `False` to `True` 
