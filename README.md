@@ -1,4 +1,4 @@
-et# Grey-slice  
+# Grey-slice  
 
 A mostly accessible, parametric, DIY medium/large format field camera that can be built with basic tools, stacked grey cardboard, and paper.
 And it can easily be modified/adapted and built with different materials (like laser-cut acrylic panels).
