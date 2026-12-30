@@ -103,6 +103,7 @@ But other materials could be used if you have the tools or order laser-cut parts
 ### Tools & Consumables
 - Metal ruler (Mandatory for cutting with utility knife)
 - T-square or set square
+- A4 printer 
 - Utility knife
 - Precision craft knife
 - Precise pencil
